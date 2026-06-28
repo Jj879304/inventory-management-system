@@ -1,16 +1,81 @@
-# React + Vite
+# Inventory Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack inventory management application built with React, Node.js, Express.js, and MySQL. The system allows users to manage inventory, track stock levels, monitor inventory value, and perform product management operations through a modern web interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Add new products
+* View all products
+* Update product quantities
+* Delete products
+* Search products by name
+* Dashboard with inventory statistics
+* Total inventory value calculation
+* Low stock alerts
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Frontend
 
-## Expanding the ESLint configuration
+* React
+* JavaScript
+* CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend
+
+* Node.js
+* Express.js
+
+### Database
+
+* MySQL
+
+## Screenshots
+
+*Add screenshots here after deployment.*
+
+## Installation
+
+1. Clone the repository
+
+```bash
+git clone <repository-url>
+```
+
+2. Install frontend dependencies
+
+```bash
+npm install
+```
+
+3. Install backend dependencies
+
+```bash
+npm install express mysql2 cors
+```
+
+4. Configure MySQL database
+
+5. Start backend server
+
+```bash
+node server.js
+```
+
+6. Start React frontend
+
+```bash
+npm run dev
+```
+
+## Future Improvements
+
+* User authentication
+* Role-based access control
+* Product categories management
+* Export inventory reports
+* Advanced analytics dashboard
+
+## Author
+
+James Snethemba Ntshingila
